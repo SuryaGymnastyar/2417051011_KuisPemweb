@@ -1,0 +1,91 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+    background-color: #eaeaea;
+    font-family: Arial, sans-serif;
+}
+
+.kontainer {
+    width: 400px;
+    max-width: 95%;
+    border-radius: 10px;
+    background-color: #fff;
+    box-shadow: 1px 1px 5px rgba(0, 0, 0, 0.5);
+    padding: 30px 20px;
+}
+
+.kontainer img {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    background-color: #eaeaea;
+}
+
+.kontainer .logo {
+    display: flex;
+    justify-content: center;
+    width: 90px; height: 90px;
+    background-color: grey;
+    margin: auto;
+    border-radius: 50%;
+}
+
+.judul {
+    margin: 14px 0px 14px 0px;
+}
+
+.judul h1 {
+    font-size: 28px;
+}
+
+.formulir {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.formulir {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.FormInput{
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    margin-bottom: 12px;
+}
+.FormInput .input {
+    padding: 6px 6px;
+    border-radius: 6px;
+    border: 1px solid #827c7c;
+}
+
+.FormInput label {
+    font-size: 14px;
+}
+
+.FormCheck {
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 14px 0px;
+}
+
+.tombolsubmit {
+    padding: 8px 0px;
+    background-color: #000;
+    color: #fff;
+    border-radius: 6px;
+}
